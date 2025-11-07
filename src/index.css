@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Imperial+Script&family=Monoton&family=Monsieur+La+Doulaise&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-monoton: "Monoton", cursive;
+}
+
+html,
+body {
+  width: 100%;
+  background-color: #151515;
+  color: white;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+@layer components {
+  main {
+    @apply relative min-h-screen w-full overflow-x-hidden;
+
+    section {
+      @apply relative min-h-screen w-full pt-[calc(3rem+var(--navbar-height))] pr-8 pb-12 pl-8;
+    }
+  }
+}
